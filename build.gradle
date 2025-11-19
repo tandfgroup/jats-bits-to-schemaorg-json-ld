@@ -81,10 +81,10 @@ def registerXsltTask = { String taskName, String defaultXmlPath, String defaultX
 //      gradlew jatsBitsToJson -Pinput=src/test/samples/jats-0001.xml
 //  - Custom input/output/xsl:
 //      gradlew jatsToJson -Pinput=src/test/samples/article-0001.xml -Poutput=build/article-0001.json -Pxsl=src/main/jats-to-json.xsl
-//      gradlew bitsToJson -Pinput=src/test/samples/book-0001.xml -Poutput=build/book-0001.json -Pxsl=src/main/bits-to-json.xsl
+//      gradlew jatsBitsToSchemaOrgJsonLd -Pinput=src/test/samples/book-0001.xml -Poutput=build/book-0001.json -Pxsl=src/main/jats-bits-to-schemaorg-json-ld.xsl
 
 registerXsltTask('jatsToJson', 'src/test/samples/article-0001.xml', 'src/main/jats-to-json.xsl')
 
 registerXsltTask('bitsToJson', 'src/test/samples/book-0001.xml', 'src/main/bits-to-json.xsl')
 
-registerXsltTask('jatsBitsToJson', 'src/test/samples/article-0001.xml', 'src/main/jats-bits-to-json-ld.xsl')
+registerXsltTask('jatsBitsToSchemaOrgJsonLd', 'src/test/samples/article-0001.xml', 'src/main/jats-bits-to-schemaorg-json-ld.xsl')

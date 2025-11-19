@@ -16,6 +16,10 @@ Rich text is converted by transforming JATS/BITS elements to HTML elements and t
 - Saxon 12+ JAR and a license for Saxon PE or EE
 - oXygen XML Editor (optional)
 
-At the present time, a paid license for Saxon PE (Professional Edition) or Saxon EE (Enterprise Edition) is required because the free Saxon HE (Home Edition) does not have support for XSLT 4.0. If you have oXygen XML Editor version 27+ it includes Saxon PE and Saxon EE version 12+. Another option is to obtain the jar files and a free 30 day license for Saxon PE or EE from https://www.saxonica.com/. Another option is to purchase a license for Saxon PE, which is very reasonably priced.
+At the present time, a paid license for Saxon PE (Professional Edition) or Saxon EE (Enterprise Edition) is required because the free Saxon HE (Home Edition) does not have support for XSLT 4.0. One option is to use oXygen XML Editor version 27+, which includes Saxon PE and Saxon EE version 12+. There is a free trial available for oXygen XML Editor. Another option is to obtain the jar files and a free 30 day license for Saxon PE or EE from https://www.saxonica.com/. Another option is to purchase a license for Saxon PE, which is very reasonably priced (£60.00).
 
-For example, download SaxonJ-PE 12.9 from saxonica.com and register for a 30-day evaluation license. Then place `saxon-pe-12.9.jar` and `saxon-license.lic` in the folder `saxon` in the project folder (relative to this readme file). Then run `gradlew jatsToJson -p`.
+For example, download SaxonJ-PE 12.9 from https://www.saxonica.com/ and register for a 30-day evaluation license. Then place `saxon-pe-12.9.jar` and `saxon-license.lic` in the folder `saxon` in the project folder (relative to this readme file). Then run:
+
+`gradlew jatsBitsToSchemaOrgJsonLd -Pinput=path/to/file.xml`.
+
+If you are using oXygen XML Editor, open the project file `jats-bits-to-schemaorg-json-ld.xpr`, open `jats-bits-to-schemaorg-json-ld.xsl` and open some JATS or BITS XML documents, and then run the XSLT using the transformation scenario `JATS/BITS to Schema.org JSON-LD`.
