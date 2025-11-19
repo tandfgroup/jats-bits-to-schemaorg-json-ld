@@ -1,0 +1,45 @@
+{
+  "license": {
+    "additionalType": "open-access",
+    "@type": "CreativeWork",
+    "description": "This work is licensed under Creative Commons Attribution 4.0"
+  },
+  "abstract": "<p>This comprehensive guide explores advanced machine learning techniques, \n                covering deep learning, neural networks, and artificial intelligence applications \n                in modern computing environments.</p>",
+  "copyrightYear": "2023",
+  "identifier": [
+    { "name":"doi", "value":"10.1234/example.book.2023", "@type":"PropertyValue" },
+    { "name":"isbn", "value":"978-0-123456-78-9", "@type":"PropertyValue" },
+    { "name":"publisher-id", "value":"PUB-2023-001", "@type":"PropertyValue" }
+  ],
+  "keywords": [ "machine learning", "artificial intelligence", "deep learning", "neural networks" ],
+  "author": [
+    {
+      "givenName": "John A.",
+      "name": "John A. Smith",
+      "familyName": "Smith",
+      "affiliation": [ {
+          "name": "Massachusetts Institute of Technology\n            Cambridge, MA\n            USA",
+          "location": { "addressCountry":"USA", "@type":"PostalAddress" },
+          "@type": "Organization"
+        } ],
+      "@type": "Person"
+    },
+    {
+      "givenName": "Sarah M.",
+      "name": "Sarah M. Johnson",
+      "familyName": "Johnson",
+      "affiliation": [ {
+          "name": "Stanford University\n            Stanford, CA\n            USA",
+          "location": { "addressCountry":"USA", "@type":"PostalAddress" },
+          "@type": "Organization"
+        } ],
+      "@type": "Person"
+    }
+  ],
+  "name": "Advanced Machine Learning Techniques: A Comprehensive Guide to Modern AI",
+  "@context": "https://schema.org",
+  "headline": "Advanced Machine Learning Techniques: A Comprehensive Guide to Modern AI",
+  "isAccessibleForFree": true,
+  "@type": "Book",
+  "copyrightNotice": "© 2023 Tech Publications Inc."
+}

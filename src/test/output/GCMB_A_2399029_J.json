@@ -1,0 +1,77 @@
+{
+  "datePublished": "2024-08-31",
+  "abstract": "<p>Alzheimer’s disease (AD) is the most prevalent neurodegenerative disease. There are currently no effective interventions to slow down or prevent the occurrence and progression of AD. Neutrophil extracellular traps (NETs) have been proven to be tightly linked to AD. This project attempted to identify hub genes for AD based on NETs. Gene expression profiles of the training set and validation set were downloaded from the Gene Expression Omnibus (GEO) database, including non-demented (ND) controls and AD samples. NET-related genes (NETRGs) were collected from the literature. Differential analysis identified 21 AD differentially expressed NETRGs (AD-DE-NETRGs) majorly linked to functions such as defense response to bacterium as well as pathways including IL-17 signaling pathway, as evidenced by enrichment analyses of Gene Ontology (GO) and Kyoto Encyclopedia of Genes and Genomes (KEGG). Protein–protein interaction (PPI) network, Minutia Cylinder-Code (MCC) algorithm, and molecular complex detection (MCODE) algorithm in the CytoHubba plug-in were employed to identify five hub genes (NFKBIA, SOCS3, CCL2, TIMP1, ACTB). Their diagnostic ability was validated in the validation set using receiver operating characteristic (ROC) curves and gene differential expression analysis. A total of 16 miRNAs and 132 lncRNAs were predicted through the mirDIP and ENCORI databases, and a lncRNA–miRNA–mRNA regulatory network was constructed using Cytoscape software. Small molecular compounds such as Benzo(a)pyrene and Copper Sulfate were predicted to target hub genes using the CTD database. This project successfully identified five hub genes, which may serve as potential biomarkers for AD, proffering clues for new therapeutic targets.</p>",
+  "copyrightYear": "2024",
+  "wordCount": "6525",
+  "identifier": [
+    { "name":"doi", "value":"10.1080/10255842.2024.2399029", "@type":"PropertyValue" },
+    { "name":"publisher-id", "value":"2399029", "@type":"PropertyValue" },
+    { "name":"submission-id", "value":"248037037", "@type":"PropertyValue" }
+  ],
+  "keywords": [
+    "Alzheimer’s disease",
+    "neutrophil extracellular traps",
+    "hub genes",
+    "Gene Expression Omnibus",
+    "immunity"
+  ],
+  "author": [
+    {
+      "givenName": "Nana",
+      "name": "Nana Qiao",
+      "familyName": "Qiao",
+      "affiliation": [ {
+          "name": "Department of Neurology, Xianyang Hospital of Yan’an University, Xianyang, China",
+          "location": { "addressCountry":"China", "addressLocality":"Xianyang", "@type":"PostalAddress" },
+          "@type": "Organization"
+        } ],
+      "@type": "Person"
+    },
+    {
+      "givenName": "He",
+      "name": "He Shao",
+      "familyName": "Shao",
+      "affiliation": [ {
+          "name": "Department of Neurology, Xianyang Hospital of Yan’an University, Xianyang, China",
+          "location": { "addressCountry":"China", "addressLocality":"Xianyang", "@type":"PostalAddress" },
+          "@type": "Organization"
+        } ],
+      "@type": "Person"
+    }
+  ],
+  "name": "Identification of neutrophil extracellular trap-related genes in Alzheimer’s disease based on comprehensive bioinformatics analysis",
+  "pageEnd": "14",
+  "articleSection": "Research Article",
+  "@context": "https://schema.org",
+  "copyrightHolder": "Informa UK Limited, trading as Taylor &amp; Francis Group",
+  "pageStart": "1",
+  "headline": "Identification of neutrophil extracellular trap-related genes in Alzheimer’s disease based on comprehensive bioinformatics analysis",
+  "isPartOf": {
+    "issn": [
+      "1025-5842",
+      "1476-8259"
+    ],
+    "identifier": [
+      { "name":"publisher-acronym", "value":"GCMB", "@type":"PropertyValue" },
+      { "name":"publisher-id", "value":"gcmb20", "@type":"PropertyValue" }
+    ],
+    "name": "Computer Methods in Biomechanics and Biomedical Engineering",
+    "@type": "Periodical",
+    "publisher": { "name":"Taylor &amp; Francis", "@type":"Organization" }
+  },
+  "@type": "ScholarlyArticle",
+  "@id": "https://doi.org/10.1080/10255842.2024.2399029",
+  "additionalProperty": [
+    { "name":"articleType", "value":"Research Article", "@type":"PropertyValue" },
+    { "name":"received", "value":"2024-03-13", "@type":"PropertyValue" },
+    { "name":"revised", "value":"2024-08-06", "@type":"PropertyValue" },
+    { "name":"accepted", "value":"2024-08-20", "@type":"PropertyValue" },
+    { "name":"figureCount", "value":"8", "@type":"PropertyValue" },
+    { "name":"tableCount", "value":"0", "@type":"PropertyValue" },
+    { "name":"pageCount", "value":"14", "@type":"PropertyValue" },
+    { "name":"sequencePositionInIssue", "value":"1", "@type":"PropertyValue" }
+  ],
+  "funding": { "@type":"Grant", "description":"Not applicable." },
+  "inLanguage": "en",
+  "copyrightNotice": "© 2024 Informa UK Limited, trading as Taylor &amp; Francis Group"
+}

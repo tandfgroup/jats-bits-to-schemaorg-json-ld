@@ -1,0 +1,476 @@
+{
+  "datePublished": "2025-02-07",
+  "license": {
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "@type": "CreativeWork",
+    "description": "This is an open access article distributed under the terms of the Creative Commons Attribution Licence, which permits unrestricted use, distribution, and reproduction in any medium, provided the original work is properly cited."
+  },
+  "abstract": "<p><b>Background</b></p><p>Machine learning and AI promise to revolutionize the way we leverage medical imaging data for improving care but require large datasets to train computational models that can be implemented in clinical practice. However, processing large and complex medical imaging datasets remains an open challenge.</p><p><b>Methods</b></p><p>To address this issue, we developed Med-ImageTools, a new Python open-source software package to automate data curation and processing while allowing researchers to share their data processing configurations more easily, lowering the barrier for other researchers to reproduce published works.</p><p><b>Use cases</b></p><p>We have demonstrated the efficiency of Med-ImageTools across three different datasets, resulting in significantly reduced processing times.</p><p><b>Conclusions</b></p><p>The AutoPipeline feature will improve the accessibility of raw clinical datasets on public archives, such as the Cancer Imaging Archive (TCIA), the largest public repository of cancer imaging, allowing machine learning researchers to process analysis-ready formats without requiring deep domain knowledge.</p>",
+  "copyrightYear": "2025",
+  "identifier": [ { "name":"doi", "value":"10.12688/f1000research.127142.3", "@type":"PropertyValue" } ],
+  "keywords": [ "medical imaging", "deep learning", "open source", "data processing", "dicom", "nifti", "nnunet" ],
+  "author": [
+    {
+      "givenName": "Sejin",
+      "name": "Sejin Kim",
+      "familyName": "Kim",
+      "affiliation": [
+        {
+          "name": "Princess Margaret Cancer Centre, University Health Network, Canada, Toronto, ON, Canada",
+          "@type": "Organization"
+        },
+        {
+          "name": "Department of Medical Biophysics, University of Toronto, Toronto, ON, Canada",
+          "@type": "Organization"
+        }
+      ],
+      "@type": "Person",
+      "jobTitle": [
+        {
+          "identifier": "",
+          "inDefinedTermSet": "https://credit.niso.org/",
+          "termCode": "Conceptualization",
+          "@type": "DefinedTerm"
+        },
+        {
+          "identifier": "",
+          "inDefinedTermSet": "https://credit.niso.org/",
+          "termCode": "Data Curation",
+          "@type": "DefinedTerm"
+        },
+        {
+          "identifier": "",
+          "inDefinedTermSet": "https://credit.niso.org/",
+          "termCode": "Formal Analysis",
+          "@type": "DefinedTerm"
+        },
+        {
+          "identifier": "",
+          "inDefinedTermSet": "https://credit.niso.org/",
+          "termCode": "Investigation",
+          "@type": "DefinedTerm"
+        },
+        {
+          "identifier": "",
+          "inDefinedTermSet": "https://credit.niso.org/",
+          "termCode": "Methodology",
+          "@type": "DefinedTerm"
+        },
+        {
+          "identifier": "",
+          "inDefinedTermSet": "https://credit.niso.org/",
+          "termCode": "Project Administration",
+          "@type": "DefinedTerm"
+        },
+        {
+          "identifier": "",
+          "inDefinedTermSet": "https://credit.niso.org/",
+          "termCode": "Software",
+          "@type": "DefinedTerm"
+        },
+        {
+          "identifier": "",
+          "inDefinedTermSet": "https://credit.niso.org/",
+          "termCode": "Validation",
+          "@type": "DefinedTerm"
+        },
+        {
+          "identifier": "",
+          "inDefinedTermSet": "https://credit.niso.org/",
+          "termCode": "Visualization",
+          "@type": "DefinedTerm"
+        },
+        {
+          "identifier": "",
+          "inDefinedTermSet": "https://credit.niso.org/",
+          "termCode": "Writing – Original Draft Preparation",
+          "@type": "DefinedTerm"
+        },
+        {
+          "identifier": "",
+          "inDefinedTermSet": "https://credit.niso.org/",
+          "termCode": "Writing – Review & Editing",
+          "@type": "DefinedTerm"
+        }
+      ]
+    },
+    {
+      "givenName": "Michal",
+      "name": "Michal Kazmierski",
+      "familyName": "Kazmierski",
+      "affiliation": [
+        {
+          "name": "Princess Margaret Cancer Centre, University Health Network, Canada, Toronto, ON, Canada",
+          "@type": "Organization"
+        },
+        {
+          "name": "Department of Medical Biophysics, University of Toronto, Toronto, ON, Canada",
+          "@type": "Organization"
+        }
+      ],
+      "@type": "Person",
+      "jobTitle": [
+        {
+          "identifier": "",
+          "inDefinedTermSet": "https://credit.niso.org/",
+          "termCode": "Conceptualization",
+          "@type": "DefinedTerm"
+        },
+        {
+          "identifier": "",
+          "inDefinedTermSet": "https://credit.niso.org/",
+          "termCode": "Methodology",
+          "@type": "DefinedTerm"
+        },
+        {
+          "identifier": "",
+          "inDefinedTermSet": "https://credit.niso.org/",
+          "termCode": "Software",
+          "@type": "DefinedTerm"
+        }
+      ]
+    },
+    {
+      "givenName": "Kevin",
+      "name": "Kevin Qu",
+      "familyName": "Qu",
+      "affiliation": [
+        {
+          "name": "Princess Margaret Cancer Centre, University Health Network, Canada, Toronto, ON, Canada",
+          "@type": "Organization"
+        },
+        {
+          "name": "Faculty of Engineering, University of Toronto, Toronto, ON, Canada",
+          "@type": "Organization"
+        }
+      ],
+      "@type": "Person",
+      "jobTitle": [
+        {
+          "identifier": "",
+          "inDefinedTermSet": "https://credit.niso.org/",
+          "termCode": "Data Curation",
+          "@type": "DefinedTerm"
+        },
+        {
+          "identifier": "",
+          "inDefinedTermSet": "https://credit.niso.org/",
+          "termCode": "Methodology",
+          "@type": "DefinedTerm"
+        },
+        {
+          "identifier": "",
+          "inDefinedTermSet": "https://credit.niso.org/",
+          "termCode": "Software",
+          "@type": "DefinedTerm"
+        },
+        {
+          "identifier": "",
+          "inDefinedTermSet": "https://credit.niso.org/",
+          "termCode": "Validation",
+          "@type": "DefinedTerm"
+        }
+      ]
+    },
+    {
+      "givenName": "Jacob",
+      "name": "Jacob Peoples",
+      "familyName": "Peoples",
+      "affiliation": [ {
+          "name": "Centre for Health Innovation, Queen's University and Kingston Health Science Centre, Kingston, ON, Canada",
+          "@type": "Organization"
+        } ],
+      "@type": "Person",
+      "jobTitle": [
+        {
+          "identifier": "",
+          "inDefinedTermSet": "https://credit.niso.org/",
+          "termCode": "Conceptualization",
+          "@type": "DefinedTerm"
+        },
+        {
+          "identifier": "",
+          "inDefinedTermSet": "https://credit.niso.org/",
+          "termCode": "Data Curation",
+          "@type": "DefinedTerm"
+        },
+        {
+          "identifier": "",
+          "inDefinedTermSet": "https://credit.niso.org/",
+          "termCode": "Methodology",
+          "@type": "DefinedTerm"
+        },
+        {
+          "identifier": "",
+          "inDefinedTermSet": "https://credit.niso.org/",
+          "termCode": "Validation",
+          "@type": "DefinedTerm"
+        },
+        {
+          "identifier": "",
+          "inDefinedTermSet": "https://credit.niso.org/",
+          "termCode": "Writing – Review & Editing",
+          "@type": "DefinedTerm"
+        }
+      ]
+    },
+    {
+      "givenName": "Minoru",
+      "name": "Minoru Nakano",
+      "familyName": "Nakano",
+      "affiliation": [ {
+          "name": "Princess Margaret Cancer Centre, University Health Network, Canada, Toronto, ON, Canada",
+          "@type": "Organization"
+        } ],
+      "@type": "Person",
+      "jobTitle": [
+        {
+          "identifier": "",
+          "inDefinedTermSet": "https://credit.niso.org/",
+          "termCode": "Resources",
+          "@type": "DefinedTerm"
+        },
+        {
+          "identifier": "",
+          "inDefinedTermSet": "https://credit.niso.org/",
+          "termCode": "Software",
+          "@type": "DefinedTerm"
+        }
+      ]
+    },
+    {
+      "givenName": "Vishwesh",
+      "name": "Vishwesh Ramanathan",
+      "familyName": "Ramanathan",
+      "affiliation": [ {
+          "name": "Department of Medical Biophysics, University of Toronto, Toronto, ON, Canada",
+          "@type": "Organization"
+        } ],
+      "@type": "Person",
+      "jobTitle": [
+        {
+          "identifier": "",
+          "inDefinedTermSet": "https://credit.niso.org/",
+          "termCode": "Methodology",
+          "@type": "DefinedTerm"
+        },
+        {
+          "identifier": "",
+          "inDefinedTermSet": "https://credit.niso.org/",
+          "termCode": "Software",
+          "@type": "DefinedTerm"
+        },
+        {
+          "identifier": "",
+          "inDefinedTermSet": "https://credit.niso.org/",
+          "termCode": "Validation",
+          "@type": "DefinedTerm"
+        }
+      ]
+    },
+    {
+      "givenName": "Joseph",
+      "name": "Joseph Marsilla",
+      "familyName": "Marsilla",
+      "affiliation": [
+        {
+          "name": "Princess Margaret Cancer Centre, University Health Network, Canada, Toronto, ON, Canada",
+          "@type": "Organization"
+        },
+        {
+          "name": "Department of Medical Biophysics, University of Toronto, Toronto, ON, Canada",
+          "@type": "Organization"
+        }
+      ],
+      "@type": "Person",
+      "jobTitle": [
+        {
+          "identifier": "",
+          "inDefinedTermSet": "https://credit.niso.org/",
+          "termCode": "Methodology",
+          "@type": "DefinedTerm"
+        },
+        {
+          "identifier": "",
+          "inDefinedTermSet": "https://credit.niso.org/",
+          "termCode": "Validation",
+          "@type": "DefinedTerm"
+        }
+      ]
+    },
+    {
+      "givenName": "Mattea",
+      "name": "Mattea Welch",
+      "familyName": "Welch",
+      "affiliation": [ {
+          "name": "Princess Margaret Cancer Centre, University Health Network, Canada, Toronto, ON, Canada",
+          "@type": "Organization"
+        } ],
+      "@type": "Person",
+      "jobTitle": [
+        {
+          "identifier": "",
+          "inDefinedTermSet": "https://credit.niso.org/",
+          "termCode": "Conceptualization",
+          "@type": "DefinedTerm"
+        },
+        {
+          "identifier": "",
+          "inDefinedTermSet": "https://credit.niso.org/",
+          "termCode": "Methodology",
+          "@type": "DefinedTerm"
+        },
+        {
+          "identifier": "",
+          "inDefinedTermSet": "https://credit.niso.org/",
+          "termCode": "Resources",
+          "@type": "DefinedTerm"
+        },
+        {
+          "identifier": "",
+          "inDefinedTermSet": "https://credit.niso.org/",
+          "termCode": "Supervision",
+          "@type": "DefinedTerm"
+        }
+      ]
+    },
+    {
+      "givenName": "Amber",
+      "name": "Amber Simpson",
+      "familyName": "Simpson",
+      "affiliation": [
+        {
+          "name": "Centre for Health Innovation, Queen's University and Kingston Health Science Centre, Kingston, ON, Canada",
+          "@type": "Organization"
+        },
+        { "name":"Vector Institute, Toronto, ON, Canada", "@type":"Organization" }
+      ],
+      "@type": "Person",
+      "jobTitle": [
+        {
+          "identifier": "",
+          "inDefinedTermSet": "https://credit.niso.org/",
+          "termCode": "Resources",
+          "@type": "DefinedTerm"
+        },
+        {
+          "identifier": "",
+          "inDefinedTermSet": "https://credit.niso.org/",
+          "termCode": "Supervision",
+          "@type": "DefinedTerm"
+        },
+        {
+          "identifier": "",
+          "inDefinedTermSet": "https://credit.niso.org/",
+          "termCode": "Writing – Review & Editing",
+          "@type": "DefinedTerm"
+        }
+      ]
+    },
+    {
+      "givenName": "Benjamin",
+      "name": "Benjamin Haibe-Kains",
+      "familyName": "Haibe-Kains",
+      "affiliation": [
+        {
+          "name": "Princess Margaret Cancer Centre, University Health Network, Canada, Toronto, ON, Canada",
+          "@type": "Organization"
+        },
+        {
+          "name": "Department of Medical Biophysics, University of Toronto, Toronto, ON, Canada",
+          "@type": "Organization"
+        },
+        {
+          "name": "Centre for Health Innovation, Queen's University and Kingston Health Science Centre, Kingston, ON, Canada",
+          "@type": "Organization"
+        },
+        { "name":"Vector Institute, Toronto, ON, Canada", "@type":"Organization" }
+      ],
+      "@type": "Person",
+      "jobTitle": [
+        {
+          "identifier": "",
+          "inDefinedTermSet": "https://credit.niso.org/",
+          "termCode": "Conceptualization",
+          "@type": "DefinedTerm"
+        },
+        {
+          "identifier": "",
+          "inDefinedTermSet": "https://credit.niso.org/",
+          "termCode": "Funding Acquisition",
+          "@type": "DefinedTerm"
+        },
+        {
+          "identifier": "",
+          "inDefinedTermSet": "https://credit.niso.org/",
+          "termCode": "Methodology",
+          "@type": "DefinedTerm"
+        },
+        {
+          "identifier": "",
+          "inDefinedTermSet": "https://credit.niso.org/",
+          "termCode": "Project Administration",
+          "@type": "DefinedTerm"
+        },
+        {
+          "identifier": "",
+          "inDefinedTermSet": "https://credit.niso.org/",
+          "termCode": "Resources",
+          "@type": "DefinedTerm"
+        },
+        {
+          "identifier": "",
+          "inDefinedTermSet": "https://credit.niso.org/",
+          "termCode": "Supervision",
+          "@type": "DefinedTerm"
+        },
+        {
+          "identifier": "",
+          "inDefinedTermSet": "https://credit.niso.org/",
+          "termCode": "Writing – Review & Editing",
+          "@type": "DefinedTerm"
+        }
+      ]
+    }
+  ],
+  "name": "Med-ImageTools: An open-source Python package for robust data processing pipelines and curating medical imaging data",
+  "articleSection": "Software Tool Article",
+  "@context": "https://schema.org",
+  "pageStart": "118",
+  "headline": "Med-ImageTools: An open-source Python package for robust data processing pipelines and curating medical imaging data",
+  "isPartOf": [
+    {
+      "issn": [ "2046-1402" ],
+      "identifier": [ { "name":"pmc", "value":"F1000Research", "@type":"PropertyValue" } ],
+      "name": "F1000Research",
+      "@type": "Periodical",
+      "publisher": { "name":"F1000 Research Limited", "@type":"Organization" }
+    },
+    { "volumeNumber":"12", "@type":"PublicationVolume" }
+  ],
+  "@type": "ScholarlyArticle",
+  "@id": "https://doi.org/10.12688/f1000research.127142.3",
+  "additionalProperty": [ { "name":"articleType", "value":"other", "@type":"PropertyValue" } ],
+  "funding": [
+    {
+      "identifier": "707609",
+      "funder": { "name":"Canadian Cancer Society", "@type":"Organization" },
+      "@type": "Grant"
+    },
+    {
+      "identifier": "426366",
+      "funder": { "name":"Canadian Institutes of Health Research", "@type":"Organization" },
+      "@type": "Grant"
+    },
+    {
+      "@type": "Grant",
+      "description": "This study has been supported by the Canadian Institutes for Health Research (Project Scheme grant #426366) and the Canadian Cancer Society (Data Transformation grant #707609)."
+    },
+    {
+      "@type": "Grant",
+      "description": "<i>The funders had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript.</i>"
+    }
+  ],
+  "inLanguage": "en",
+  "copyrightNotice": "Copyright: © 2025 Kim S et al."
+}

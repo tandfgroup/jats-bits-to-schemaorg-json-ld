@@ -1,0 +1,61 @@
+{
+  "author": [
+    { "givenName":"Frank", "name":"Frank Foundling", "familyName":"Foundling", "@type":"Person" },
+    { "name":"anon.", "@type":"Person" },
+    { "name":"Named Group", "@type":"Person" },
+    { "name":"Alfonso", "@type":"Person" },
+    {
+      "identifier": [ {
+          "name": "orcid",
+          "value": "https://orcid.org/0009-0000-2414-5683",
+          "@type": "PropertyValue"
+        } ],
+      "name": "Orca",
+      "@type": "Person"
+    },
+    {
+      "identifier": [ {
+          "name": "orcid",
+          "value": "https://orcid.org/0009-0000-2414-5683",
+          "@type": "PropertyValue"
+        } ],
+      "name": "Orco",
+      "@type": "Person"
+    },
+    {
+      "name": "Jules",
+      "affiliation": [ { "name":"University of Life", "@type":"Organization" } ],
+      "@type": "Person"
+    },
+    {
+      "name": "Bear",
+      "affiliation": [ {
+          "identifier": [ { "name":"ror", "value":"https://ror.org/04bptvv47", "@type":"PropertyValue" } ],
+          "name": "Daily Life",
+          "@type": "Organization"
+        } ],
+      "@type": "Person"
+    }
+  ],
+  "name": "Sample article <i>one</i>: with a subtitle",
+  "articleSection": "Articles",
+  "@context": "https://schema.org",
+  "headline": "Sample article <i>one</i>: with a subtitle",
+  "isAccessibleForFree": true,
+  "@type": "ScholarlyArticle",
+  "contributor": [ {
+      "name": "Elfo",
+      "@type": "Person",
+      "jobTitle": [
+        "Editor",
+        {
+          "identifier": "https://credit.niso.org/contributor-roles/conceptualization/",
+          "inDefinedTermSet": "https://credit.niso.org/",
+          "termCode": "Conceptualization",
+          "@type": "DefinedTerm"
+        }
+      ]
+    } ],
+  "additionalProperty": [ { "name":"articleType", "value":"Other", "@type":"PropertyValue" } ],
+  "inLanguage": "en"
+}

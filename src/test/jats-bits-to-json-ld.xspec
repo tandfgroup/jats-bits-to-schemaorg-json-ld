@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<x:description xmlns:x="http://www.jenitennison.com/xslt/xspec"
+  stylesheet="../main/jats-bits-to-json-ld.xsl">
+  
+  <x:scenario label="begin">
+    <x:context>
+      <article>
+        <front>
+          <article-meta>
+            <title-group>
+              <article-title>Begin</article-title>
+            </title-group>
+          </article-meta>
+        </front>
+      </article>
+    </x:context>
+    <x:expect label="json" select="parse-json(.)">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type":"ScholarlyArticle", 
+            "headline":"Begin"
+          }
+        ]
+      }
+    </x:expect>
+  </x:scenario>
+  
+  <x:scenario label="article">
+    <x:context href="samples/article-0001.xml" select="article"/>
+    <x:expect label="ScholarlyArticle structure" select="parse-json(.)">
+      {
+        "@context": "https://schema.org",
+        "@type": "ScholarlyArticle"
+      }
+    </x:expect>
+  </x:scenario>
+  
+    
+</x:description>

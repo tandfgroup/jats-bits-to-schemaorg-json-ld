@@ -1,0 +1,168 @@
+{
+  "datePublished": "2024-09-01",
+  "abstract": "<p>The codesign of healthcare technologies with children harnesses their creativity to generate outputs that resonate with them. However, codesigning with vulnerable children can present challenges due to the complexities inherent in such projects. Traditional research tools, such as interviews, are commonly utilized in codesign processes, enabling children to share their previous experiences but may not actively engage them in idea generation. Studies incorporating creative tools have yet to undergo comprehensive review, hindering a deeper understanding of how children are involved in such projects. To address this gap, we conducted a scoping review to identify how creative design tools are employed in the codesign of healthcare technologies with children. Our analysis of research papers published in peer-reviewed journals revealed that children are often involved as subjects in the design process, providing valuable information to guide designers’ decisions, but are not fully integrated into idea generation. Additionally, these studies reported flexible applications of design tools in terms of structure and timeframe. In response to these findings, we propose a framework to facilitate the planning of codesign workshops with children in healthcare technology projects and reflect on the practical and ethical challenges associated with such practices.</p>",
+  "copyrightYear": "2025",
+  "wordCount": "7681",
+  "identifier": [
+    { "name":"doi", "value":"10.1080/24735132.2025.2454110", "@type":"PropertyValue" },
+    { "name":"publisher-id", "value":"2454110", "@type":"PropertyValue" },
+    { "name":"submission-id", "value":"237778396", "@type":"PropertyValue" }
+  ],
+  "keywords": [
+    "Healthcare technology",
+    "codesign",
+    "participatory design",
+    "user-centred design",
+    "children"
+  ],
+  "author": [
+    {
+      "givenName": "Leandro M.",
+      "identifier": [ {
+          "name": "orcid",
+          "value": "https://orcid.org/0000-0002-4403-2085",
+          "@type": "PropertyValue"
+        } ],
+      "name": "Leandro M. Tonetto",
+      "familyName": "Tonetto",
+      "affiliation": [ {
+          "name": "School of Industrial Design, Georgia Institute of Technology, Atlanta, GA, USA",
+          "location": {
+            "addressCountry": "USA",
+            "addressRegion": "GA",
+            "addressLocality": "Atlanta",
+            "@type": "PostalAddress"
+          },
+          "@type": "Organization"
+        } ],
+      "@type": "Person"
+    },
+    {
+      "givenName": "Roberta R.",
+      "name": "Roberta R. Mandelli",
+      "familyName": "Mandelli",
+      "affiliation": [ {
+          "name": "Department of Design, Universidade do Vale do Rio dos Sinos, Porto Alegre, Brazil",
+          "location": { "addressCountry":"Brazil", "addressLocality":"Porto Alegre", "@type":"PostalAddress" },
+          "@type": "Organization"
+        } ],
+      "@type": "Person"
+    },
+    {
+      "givenName": "Raíssa S.",
+      "name": "Raíssa S. Fontoura",
+      "familyName": "Fontoura",
+      "affiliation": [ {
+          "name": "Department of Design, Universidade do Vale do Rio dos Sinos, Porto Alegre, Brazil",
+          "location": { "addressCountry":"Brazil", "addressLocality":"Porto Alegre", "@type":"PostalAddress" },
+          "@type": "Organization"
+        } ],
+      "@type": "Person"
+    },
+    {
+      "givenName": "Jennifer R.",
+      "name": "Jennifer R. DuBose",
+      "familyName": "DuBose",
+      "affiliation": [ {
+          "name": "SimTigrate Design Lab, Georgia Institute of Technology, Atlanta, GA, USA",
+          "location": {
+            "addressCountry": "USA",
+            "addressRegion": "GA",
+            "addressLocality": "Atlanta",
+            "@type": "PostalAddress"
+          },
+          "@type": "Organization"
+        } ],
+      "@type": "Person"
+    },
+    {
+      "givenName": "Craig",
+      "name": "Craig Zimring",
+      "familyName": "Zimring",
+      "affiliation": [ {
+          "name": "SimTigrate Design Lab, Georgia Institute of Technology, Atlanta, GA, USA",
+          "location": {
+            "addressCountry": "USA",
+            "addressRegion": "GA",
+            "addressLocality": "Atlanta",
+            "@type": "PostalAddress"
+          },
+          "@type": "Organization"
+        } ],
+      "@type": "Person"
+    }
+  ],
+  "name": "Codesign of healthcare technology with children: a scoping review",
+  "pageEnd": "317",
+  "articleSection": "Review Article",
+  "@context": "https://schema.org",
+  "copyrightHolder": "Informa UK Limited, trading as Taylor &amp; Francis Group",
+  "pageStart": "298",
+  "headline": "Codesign of healthcare technology with children: a scoping review",
+  "isPartOf": [
+    {
+      "issn": [
+        "2473-5132",
+        "2473-5140"
+      ],
+      "identifier": [
+        { "name":"publisher-acronym", "value":"RFDH", "@type":"PropertyValue" },
+        { "name":"publisher-id", "value":"rfdh20", "@type":"PropertyValue" }
+      ],
+      "name": "Design for Health",
+      "@type": "Periodical",
+      "publisher": { "name":"Routledge", "@type":"Organization" }
+    },
+    { "volumeNumber":"8", "@type":"PublicationVolume" },
+    { "issueNumber":"3", "@type":"PublicationIssue" }
+  ],
+  "@type": "ScholarlyArticle",
+  "@id": "https://doi.org/10.1080/24735132.2025.2454110",
+  "additionalProperty": [
+    { "name":"articleType", "value":"Review Article", "@type":"PropertyValue" },
+    { "name":"received", "value":"2023-08-14", "@type":"PropertyValue" },
+    { "name":"accepted", "value":"2025-01-05", "@type":"PropertyValue" },
+    { "name":"figureCount", "value":"3", "@type":"PropertyValue" },
+    { "name":"tableCount", "value":"0", "@type":"PropertyValue" },
+    { "name":"pageCount", "value":"20", "@type":"PropertyValue" },
+    { "name":"sequencePositionInIssue", "value":"2", "@type":"PropertyValue" }
+  ],
+  "funding": [
+    {
+      "funder": {
+        "identifier": "10.13039/501100003593",
+        "name": "Conselho Nacional de Desenvolvimento Científico e Tecnológico",
+        "@type": "Organization"
+      },
+      "@type": "Grant"
+    },
+    {
+      "funder": {
+        "identifier": "10.13039/501100002322",
+        "name": "Coordenação de Aperfeiçoamento de Pessoal de Nível Superior",
+        "@type": "Organization"
+      },
+      "@type": "Grant"
+    },
+    {
+      "funder": {
+        "name": "This article was supported by Conselho Nacional de Desenvolvimento Cient&#x000ED;fico e Tecnol&#x000F3;gico",
+        "@type": "Organization"
+      },
+      "@type": "Grant"
+    },
+    {
+      "funder": {
+        "name": "Coordena&#x000E7;&#x000E3;o de Aperfei&#x000E7;oamento de Pessoal de N&#x000ED;vel Superior",
+        "@type": "Organization"
+      },
+      "@type": "Grant"
+    },
+    {
+      "@type": "Grant",
+      "description": "This article was supported by Conselho Nacional de Desenvolvimento Científico e Tecnológico; Coordenação de Aperfeiçoamento de Pessoal de Nível Superior."
+    }
+  ],
+  "inLanguage": "en",
+  "copyrightNotice": "© 2025 Informa UK Limited, trading as Taylor &amp; Francis Group"
+}

@@ -1,0 +1,126 @@
+{
+  "datePublished": "2025-09-30",
+  "license": {
+    "additionalType": "open-access",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "@type": "CreativeWork",
+    "description": "This is an Open Access article distributed under the terms of the Creative Commons Attribution License (<a href=\"http://creativecommons.org/licenses/by/4.0/\">http://creativecommons.org/licenses/by/4.0/</a>), which permits unrestricted use, distribution, and reproduction in any medium, provided the original work is properly cited. The terms on which this article has been published allow the posting of the Accepted Manuscript in a repository by the author(s) or with their consent."
+  },
+  "abstract": "<p><b>Background</b></p><p>This study aims to determine low energy availability prevalence (LEA) in adolescent female artistic gymnasts and to compare the dietary habits and sleep between those with LEA and those without.</p><p><b>Methods</b></p><p>Height, weight, and body composition (BodPod) were measured following an overnight fast. Participants were then fitted with hip- and wrist-worn accelerometers to assess exercise energy expenditure (EEE) and sleep, respectively, for three consecutive days. Daily energy intake (EI) was assessed using a digital food log and evaluated against the International Society of Sports Nutrition (ISSN) dietary recommendations for athletic populations. As this was a free-living study, participants were asked to maintain their normal behaviors.</p><p><b>Results</b></p><p>Twelve female artistic gymnasts (15 ± 1 yrs, 160.6 ± 5.5 cm, 55.8 ± 4.6 kg, 14.9 ± 6.4% body fat, 47.4 ± 4.3 kg fat-free mass (FFM)) participated in the study. Mean EA was 28.9 ± 13.5 kcals/kg<sup>−1</sup>FFM with six gymnasts (50%) presenting in a LEA state. Gymnasts with LEA consumed significantly fewer calories than those without (1451 ± 447 vs 2388 ± 458 kcals; <i>p</i> = 0.008). Those in a LEA state also had significantly lower protein (0.8 ± 0.2 vs 1.5 ± 0.4 g/kg; <i>p</i> = 0.007) and carbohydrate (3.1 ± 0.8 vs 4.8 ± 0.8 g/kg; <i>p</i> = 0.004) intake compared to gymnasts without LEA. Based on ISSN recommendations, 33.3% of gymnasts met PRO (1.4–2.0 g/kg<sup>−1</sup>), 8.3% met CHO (5–7 g/kg<sup>−1</sup>), while 100% met recommendations for fat (20–35% of total EI). EEE was 550 ± 131 kcal<sup>−1</sup>, with no differences by EA status. Those with LEA spent less time in bed (390 ± 56 vs 498 ± 35 min; <i>p</i> = 0.002) and had a lower total sleep time (346 ± 57 vs 439 ± 33 min; <i>p</i> = 0.006), yet fewer number of awakenings (17 ± 6 vs 24 ± 4; <i>p</i> = 0.035) compared to gymnasts without LEA. No differences in body composition or other sleep parameters were observed.</p><p><b>Conclusions</b></p><p>In the present study, 50% of gymnasts presented in a LEA state. Regardless of EA status, most gymnasts did not meet the dietary recommendations for protein or carbohydrates. Additionally, those in a LEA state presented with sleep impairments, which could potentially impair recovery and performance. These findings underscore the need for future research to address the dietary and sleep habits in adolescent gymnasts to optimize health and athletic performance.</p>",
+  "copyrightYear": "2025",
+  "wordCount": "564",
+  "identifier": [
+    { "name":"doi", "value":"10.1080/15502783.2025.2550155", "@type":"PropertyValue" },
+    { "name":"publisher-id", "value":"2550155", "@type":"PropertyValue" }
+  ],
+  "keywords": [ "Energy intake", "sleep", "Female Athlete", "Macronutrients" ],
+  "author": [
+    {
+      "givenName": "Hannah K.",
+      "name": "Hannah K. Eberhardt",
+      "familyName": "Eberhardt",
+      "affiliation": [
+        {
+          "name": "University of South Carolina Upstate, Department of Human Performance and Health, Spartanburg, SC, USA",
+          "location": {
+            "addressCountry": "USA",
+            "addressRegion": "SC",
+            "addressLocality": "Spartanburg",
+            "@type": "PostalAddress"
+          },
+          "@type": "Organization"
+        },
+        {
+          "name": "Florida State University, Institute of Sports Sciences Medicine, Tallahassee, FL, USA",
+          "location": {
+            "addressCountry": "USA",
+            "addressRegion": "FL",
+            "addressLocality": "Tallahassee",
+            "@type": "PostalAddress"
+          },
+          "@type": "Organization"
+        }
+      ],
+      "@type": "Person"
+    },
+    {
+      "givenName": "Michael J.",
+      "identifier": [ {
+          "name": "orcid",
+          "value": "https://orcid.org/0000-0002-1939-7656",
+          "@type": "PropertyValue"
+        } ],
+      "name": "Michael J. Ormsbee",
+      "familyName": "Ormsbee",
+      "affiliation": [
+        {
+          "name": "Florida State University, Institute of Sports Sciences Medicine, Tallahassee, FL, USA",
+          "location": {
+            "addressCountry": "USA",
+            "addressRegion": "FL",
+            "addressLocality": "Tallahassee",
+            "@type": "PostalAddress"
+          },
+          "@type": "Organization"
+        },
+        {
+          "name": "University of KwaZulu-Natal, School of Health Sciences, Discipline of Biokinetics, Exercise and Leisure Sciences, Durban, South Africa",
+          "location": { "addressCountry":"South Africa", "addressLocality":"Durban", "@type":"PostalAddress" },
+          "@type": "Organization"
+        }
+      ],
+      "@type": "Person"
+    },
+    {
+      "givenName": "Patrick G.",
+      "name": "Patrick G. Saracino",
+      "familyName": "Saracino",
+      "affiliation": [ {
+          "name": "University of South Carolina Upstate, Department of Human Performance and Health, Spartanburg, SC, USA",
+          "location": {
+            "addressCountry": "USA",
+            "addressRegion": "SC",
+            "addressLocality": "Spartanburg",
+            "@type": "PostalAddress"
+          },
+          "@type": "Organization"
+        } ],
+      "@type": "Person"
+    }
+  ],
+  "name": "A comparison of dietary habits and sleep in adolescent female gymnasts with and without low energy availability",
+  "articleSection": "Abstract",
+  "@context": "https://schema.org",
+  "copyrightHolder": "The Author(s)",
+  "pageStart": "2550155",
+  "headline": "A comparison of dietary habits and sleep in adolescent female gymnasts with and without low energy availability",
+  "isPartOf": [
+    {
+      "issn": [ "1550-2783" ],
+      "identifier": [
+        { "name":"publisher-id", "value":"rssn20", "@type":"PropertyValue" },
+        { "name":"publisher-acronym", "value":"RSSN", "@type":"PropertyValue" }
+      ],
+      "name": "Journal of the International Society of Sports Nutrition",
+      "@type": "Periodical",
+      "publisher": { "name":"Routledge", "@type":"Organization" }
+    },
+    { "volumeNumber":"22", "@type":"PublicationVolume" },
+    { "issueNumber":"S2", "@type":"PublicationIssue" }
+  ],
+  "isAccessibleForFree": true,
+  "@type": "ScholarlyArticle",
+  "@id": "https://doi.org/10.1080/15502783.2025.2550155",
+  "additionalProperty": [
+    { "name":"articleType", "value":"Abstract", "@type":"PropertyValue" },
+    { "name":"figureCount", "value":"0", "@type":"PropertyValue" },
+    { "name":"pageCount", "value":"1", "@type":"PropertyValue" },
+    { "name":"sequencePositionInIssue", "value":"18", "@type":"PropertyValue" }
+  ],
+  "funding": {
+    "@type": "Grant",
+    "description": "The author(s) reported that there is no funding associated with the work featured in this article."
+  },
+  "inLanguage": "en",
+  "copyrightNotice": "© 2025 The Author(s). Published by Informa UK Limited, trading as Taylor &amp; Francis Group."
+}

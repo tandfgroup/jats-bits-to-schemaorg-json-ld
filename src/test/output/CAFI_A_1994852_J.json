@@ -1,0 +1,64 @@
+{
+  "datePublished": "2024-01-02",
+  "abstract": "<p>The colonial historiography of Africa renders the continent <i>historyless</i>, oriental, and primitive. This cultural misrepresentation of Africa has dominated Western imagination and influenced the relationship of the West with Africa for a number of decades, while traces of this prejudice still subsist till now. Like other Africanist writings that repudiate jaundiced colonial African historiography, Tade Ipadeola’s <i>The Sahara Testaments</i> (2012) offers a literary theorisation for interrogating the historiography through revisionism and temporality. Ipadeola assumes the role of a historical revisionist, making efforts to rectify Western ahistorical perception of Africa through empirical historical events, sites, and panjandrums. He uses the power of poetry to reinvigorate Africa’s past, projecting it as a tool to rebuild the future of the continent. As a revisionist, he refuses to accept the traditionalist colonial perspective of African historiography that is pro-West, but calls for a revisit and celebration of Africa’s past as a defining moment in the history of a continent relegated to the margins of global economy and development. Drawing on Ipadeola’s position, this article contends that Africa’s history should reflect triadic temporal linearity, rather than limiting its historical development to <i>then</i> and <i>now</i>, because doing so is self-defeating.</p>",
+  "copyrightYear": "2021",
+  "identifier": [
+    { "name":"doi", "value":"10.1080/14725843.2021.1994852", "@type":"PropertyValue" },
+    { "name":"publisher-id", "value":"1994852", "@type":"PropertyValue" },
+    { "name":"submission-id", "value":"CAFI-2020-0160.R3", "@type":"PropertyValue" }
+  ],
+  "keywords": [ "African historiography", "the Sahara", "Boko Haram and Al-Shabaab", "Tade Ipadeola" ],
+  "author": [ {
+      "givenName": "Emmanuel",
+      "identifier": [ {
+          "name": "orcid",
+          "value": "https://orcid.org/0000-0002-2517-3333",
+          "@type": "PropertyValue"
+        } ],
+      "name": "Emmanuel Adeniyi",
+      "familyName": "Adeniyi",
+      "affiliation": [ {
+          "name": "Department of English and Literary Studies, Federal University, Oye-Ekiti, Nigeria",
+          "location": { "addressCountry":"Nigeria", "addressLocality":"Oye-Ekiti", "@type":"PostalAddress" },
+          "@type": "Organization"
+        } ],
+      "@type": "Person"
+    } ],
+  "name": "‘Africa is dying and no one gives a damn’: combating colonial historiography with revisionism, temporality in Tade Ipadeola’s <i>The Sahara Testaments</i>",
+  "pageEnd": "59",
+  "articleSection": "Article",
+  "@context": "https://schema.org",
+  "copyrightHolder": "Informa UK Limited, trading as Taylor &amp; Francis Group",
+  "pageStart": "38",
+  "headline": "‘Africa is dying and no one gives a damn’: combating colonial historiography with revisionism, temporality in Tade Ipadeola’s <i>The Sahara Testaments</i>",
+  "isPartOf": [
+    {
+      "issn": [
+        "1472-5843",
+        "1472-5851"
+      ],
+      "identifier": [
+        { "name":"publisher-id", "value":"cafi20", "@type":"PropertyValue" },
+        { "name":"publisher-acronym", "value":"CAFI", "@type":"PropertyValue" }
+      ],
+      "name": "African Identities",
+      "@type": "Periodical",
+      "publisher": { "name":"Routledge", "@type":"Organization" }
+    },
+    { "volumeNumber":"22", "@type":"PublicationVolume" },
+    { "issueNumber":"1", "@type":"PublicationIssue" }
+  ],
+  "@type": "ScholarlyArticle",
+  "@id": "https://doi.org/10.1080/14725843.2021.1994852",
+  "additionalProperty": [
+    { "name":"articleType", "value":"Research Article", "@type":"PropertyValue" },
+    { "name":"received", "value":"2020-10-18", "@type":"PropertyValue" },
+    { "name":"accepted", "value":"2021-10-13", "@type":"PropertyValue" },
+    { "name":"figureCount", "value":"0", "@type":"PropertyValue" },
+    { "name":"referenceCount", "value":"53", "@type":"PropertyValue" },
+    { "name":"pageCount", "value":"22", "@type":"PropertyValue" },
+    { "name":"sequencePositionInIssue", "value":"3", "@type":"PropertyValue" }
+  ],
+  "inLanguage": "en",
+  "copyrightNotice": "© 2021 Informa UK Limited, trading as Taylor &amp; Francis Group"
+}

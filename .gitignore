@@ -3,3 +3,11 @@
 
 # Ignore Gradle build output directory
 build
+
+# Ignore Saxon library files and license
+saxon/
+saxon-license.lic
+
+# Ignore XSpec result files and directories
+*-result.html
+xspec/

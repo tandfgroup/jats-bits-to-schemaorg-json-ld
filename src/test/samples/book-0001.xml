@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<book 
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    xsi:noNamespaceSchemaLocation="https://jats.nlm.nih.gov/extensions/bits/2.0/xsd/BITS-book2.xsd"
+    book-type="monograph"
+    dtd-version="2.0">
+    
+    <book-meta>
+        <book-id book-id-type="doi">10.1234/example.book.2023</book-id>
+        <book-id book-id-type="isbn">978-0-123456-78-9</book-id>
+        <book-id book-id-type="publisher-id">PUB-2023-001</book-id>
+        
+        <book-title-group>
+            <book-title>Advanced Machine Learning Techniques</book-title>
+            <subtitle>A Comprehensive Guide to Modern AI</subtitle>
+        </book-title-group>
+        
+        <contrib-group>
+            <contrib contrib-type="author">
+                <name>
+                    <surname>Smith</surname>
+                    <given-names>John A.</given-names>
+                </name>
+                <xref ref-type="aff" rid="aff1"/>
+                <bio>
+                    <p>Dr. John A. Smith is a professor of Computer Science at MIT.</p>
+                </bio>
+            </contrib>
+            <contrib contrib-type="author">
+                <name>
+                    <surname>Johnson</surname>
+                    <given-names>Sarah M.</given-names>
+                </name>
+                <xref ref-type="aff" rid="aff2"/>
+            </contrib>
+        </contrib-group>
+        
+        <aff id="aff1">
+            <institution>Massachusetts Institute of Technology</institution>
+            <addr-line>Cambridge, MA</addr-line>
+            <country>USA</country>
+        </aff>
+        
+        <aff id="aff2">
+            <institution>Stanford University</institution>
+            <addr-line>Stanford, CA</addr-line>
+            <country>USA</country>
+        </aff>
+        
+        <pub-date publication-format="print" date-type="pub">
+            <day>15</day>
+            <month>03</month>
+            <year>2023</year>
+        </pub-date>
+        
+        <publisher>
+            <publisher-name>Tech Publications Inc.</publisher-name>
+            <publisher-loc>New York, NY</publisher-loc>
+        </publisher>
+        
+        <edition>2nd Edition</edition>
+        
+        <permissions>
+            <copyright-statement>© 2023 Tech Publications Inc.</copyright-statement>
+            <copyright-year>2023</copyright-year>
+            <license license-type="open-access">
+                <license-p>This work is licensed under Creative Commons Attribution 4.0</license-p>
+            </license>
+        </permissions>
+        
+        <abstract>
+            <p>This comprehensive guide explores advanced machine learning techniques, 
+                covering deep learning, neural networks, and artificial intelligence applications 
+                in modern computing environments.</p>
+        </abstract>
+        
+        <kwd-group>
+            <kwd>machine learning</kwd>
+            <kwd>artificial intelligence</kwd>
+            <kwd>deep learning</kwd>
+            <kwd>neural networks</kwd>
+        </kwd-group>
+        
+        <counts>
+            <book-fig-count count="75"/>
+            <book-table-count count="25"/>
+            <book-ref-count count="200"/>
+            <book-page-count count="450"/>
+        </counts>
+    </book-meta>
+    
+</book>
